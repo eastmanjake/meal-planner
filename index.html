@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meal Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🥗 Meal Planner</h1>
+    <p class="subtitle">Week of <span id="week-date"></span></p>
+  </header>
+
+  <main>
+    <section id="recipe-section">
+      <div class="section-header">
+        <h2>Choose your meals</h2>
+        <span id="selection-count">0 / 7 selected</span>
+      </div>
+      <div id="recipe-grid"></div>
+      <div class="action-bar">
+        <button id="shuffle-btn">🔀 Shuffle</button>
+        <button id="build-btn" disabled>Build my week →</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="data/recipes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
